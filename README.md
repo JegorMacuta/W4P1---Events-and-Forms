@@ -90,6 +90,8 @@ for (let childOption of children) {
 }
 ```
 
+#####Got to here
+
 **Inside your event handler function, add a conditional that checks the value of the event target (`event.target.value`) and changes the CSS display property of the follow up question as appropriate.** The event target value will be the `value` attribute you gave each radio button for questions 5. I used values of "yes" and "no". Here is my completed event handler function:
 
 ```

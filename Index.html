@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset="utf-8">
+        <link href="style.css" type="text/css" rel="stylesheet">
+        <title>Adoption</title>
+        
+    </head>
+    <body>
+        <h1>Cat Adoption Form</h1>
+
+        <label for="fullName">Enter your full name:</label>
+        <input id="fullName" name="fullName" type="text" placeholder="Your name" required><br>
+
+        <label for="email">Enter your E-mail address</label>
+        <input id="email" name="email" type="email" placeholder="Your E-mail" required><br>
+
+        <label for="phoneNumber">Enter your phone number:</label>
+        <input id="phoneNumber" name="phoneNumber" type="text" placeholder="Your phone number"><br>
+
+        <fieldset>
+            <legend>Do you have an outdoor space?</legend>
+            <label for="yesOutside">Yes</label>
+            <input id="yesOutside" name="outsideSpace" type="radio" value="yes" required><br>
+            <label for="noOutside">No</label>
+            <input id="noOutside" name="outsideSpace" type="radio" value="no"><br>
+        </fieldset>
+
+        <fieldset>
+
+            <legend>Do you have children who: either live-in, or regularly visit? If yes, provide the age range.</legend>
+            <label for="yesChildren">Yes</label>
+            <input id="yesChildren" name="children" type="radio" value="yes" required><br>
+            <label for="noChildren">No</label>
+            <input id="noChildren" name="children" type="radio" value="no"><br>
+
+            <label id="ageChildrenLabel" for="ageChildren">Ages:</label>
+            <input id="ageChildren" name="ageChildren" type="text" placeholder="X - Y"><br>
+        
+        </fieldset>
+
+        <fieldset>
+
+            <legend>Do you have other pets in the home? If yes, select the boxes that apply.</legend>
+            <label for="yesPets">Yes</label>
+            <input id="yesPets" name="pets" type="radio" value="yes" required><br>
+            <label for="noPets">No</label>
+            <input id="noPets" name="pets" type="radio" value="no"><br>
+            
+            <fieldset id="typePets">
+
+                <legend>Select the species that apply.</legend>
+                <label for="petCat">Cat</label>
+                <input id="petCat" name="typePets" type="checkbox"><br>
+
+                <label for="petDog">Dog</label>
+                <input id="petDog" name="typePets" type="checkbox"><br>
+
+                <label for="petSmallMammal">Small Mammal</label>
+                <input id="petSmallMammal" name="typePets" type="checkbox"><br>
+
+                <label for="petBunny">Bunny</label>
+                <input id="petBunny" name="typePets" type="checkbox"><br>
+
+                <label for="petSmallReptile">Small Reptile</label>
+                <input id="petSmallReptile" name="typePets" type="checkbox"><br>
+
+                <label for="petArachnid">Arachnid</label>
+                <input id="petArachnid" name="typePets" type="checkbox"><br>
+
+                <label for="petBird">Bird</label>
+                <input id="petBird" name="typePets" type="checkbox"><br>
+
+            </fieldset>
+
+        </fieldset>
+
+        <label for="submit"></label>
+        <input id="submit" type="submit" value="Submit"><br>
+        <script src="JS.js"></script>
+     </body>
+
+</html>
